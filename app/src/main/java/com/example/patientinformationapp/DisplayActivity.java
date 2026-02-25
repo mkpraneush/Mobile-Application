@@ -9,7 +9,7 @@ public class DisplayActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setTitle("Output - Reg No: 123456");
+        setTitle("Output - Reg No: 23ITR087");
         setContentView(R.layout.activity_display);
 
         TextView tv = findViewById(R.id.tvResult);
@@ -18,7 +18,6 @@ public class DisplayActivity extends AppCompatActivity {
         String age = getIntent().getStringExtra("age");
         String phone = getIntent().getStringExtra("phone");
         String date = getIntent().getStringExtra("date");
-
         tv.setText("Name: " + name +
                 "\nAge: " + age +
                 "\nPhone: " + phone +
